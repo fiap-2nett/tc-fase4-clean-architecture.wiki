@@ -4,19 +4,23 @@
 
 ### Introdução
 
-Este documento especifica os requisitos de sistemas - funcionais e não funcionais - de um sistema 
-de Help Desk. Esse sistema permite o gerenciamento de informações relacionadas a tickets e 
+Este documento especifica os requisitos de sistemas - funcionais e não funcionais - de uma solução 
+de Help Desk. Essa solução permite o gerenciamento de informações relacionadas a tickets e 
 suas particularidades. Seu propósito é ser um suporte à gestão operacional, com maior controle 
 e centralização das informações.
 
 Conheça o time responsável pelo desenvolvimento do projeto.:
 
-[Membros](https://github.com/fiap-2nett/tc-fase1/wiki/Membros)
+[Membros](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Membros)
 
 Abaixo mais detalhes da solução.:
 
-[1. Definições, Acrônimos e Abreviações](https://github.com/fiap-2nett/tc-fase1/wiki/Defini%C3%A7oes-Acr%C3%B4nimos-&-Abrevia%C3%A7%C3%B5es)
+[1. Definições, Acrônimos e Abreviações](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Defini%C3%A7oes-Acr%C3%B4nimos-&-Abrevia%C3%A7%C3%B5es)
 
-[2. Requisitos Funcionais](https://github.com/fiap-2nett/tc-fase1/wiki/Requisitos-Funcionais)
+[2. Requisitos Funcionais](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Requisitos-Funcionais)
 
-[3. Requisitos Não Funcionais](https://github.com/fiap-2nett/tc-fase1/wiki/Requisitos-N%C3%A3o-Funcionais)
+[3. Requisitos Não Funcionais](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Requisitos-N%C3%A3o-Funcionais)
+
+Vide tela de Login inicial da solução.:
+
+![Login](images/screens/login.png)
