@@ -13,6 +13,6 @@ HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
 **[RF21]** Caso algum usuário tente realizar a ação descrita em RF20, o sistema deverá retornar como resposta 
 o código HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
 
-[2.5.1 Cancelamento de Tickets](https://github.com/fiap-2nett/tc-fase1/wiki/Cancelamento-de-Tickets)
+[2.5.1 Cancelamento de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Cancelamento-de-Tickets)
 
-[2.5.1 Conclusão de Tickets](https://github.com/fiap-2nett/tc-fase1/wiki/Conclus%C3%A3o-de-Tickets)
+[2.5.1 Conclusão de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets)

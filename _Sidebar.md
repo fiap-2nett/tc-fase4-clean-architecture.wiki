@@ -20,15 +20,15 @@
 
 3. [Requisitos Não Funcionais][reqnotfunc]
 
-[home]: https://github.com/fiap-2nett/tc-fase1/wiki/Home
-[members]: https://github.com/fiap-2nett/tc-fase1/wiki/Membros
-[abbr]: https://github.com/fiap-2nett/tc-fase1/wiki/Defini%C3%A7oes-Acr%C3%B4nimos-&-Abrevia%C3%A7%C3%B5es
-[reqfunc]: https://github.com/fiap-2nett/tc-fase1/wiki/Requisitos-Funcionais
-[createticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Abertura-de-Tiickets
-[getticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Consulta-de-Tickets
-[editticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Edi%C3%A7%C3%A3o-de-Tickets
-[assignticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Atribui%C3%A7%C3%A3o-de-Tickets
-[changestatusticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Altera%C3%A7%C3%A3o-de-Status-de-Tickets
-[cancellticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Cancelamento-de-Tickets
-[closeticket]: https://github.com/fiap-2nett/tc-fase1/wiki/Conclus%C3%A3o-de-Tickets
-[reqnotfunc]: https://github.com/fiap-2nett/tc-fase1/wiki/Requisitos-N%C3%A3o-Funcionais
+[home]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Home
+[members]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Membros
+[abbr]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Defini%C3%A7oes-Acr%C3%B4nimos-&-Abrevia%C3%A7%C3%B5es
+[reqfunc]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Requisitos-Funcionais
+[createticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Abertura-de-Tiickets
+[getticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Consulta-de-Tickets
+[editticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Edi%C3%A7%C3%A3o-de-Tickets
+[assignticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Atribui%C3%A7%C3%A3o-de-Tickets
+[changestatusticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Altera%C3%A7%C3%A3o-de-Status-de-Tickets
+[cancellticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Cancelamento-de-Tickets
+[closeticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets
+[reqnotfunc]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Requisitos-N%C3%A3o-Funcionais
