@@ -10,7 +10,7 @@
 
 [2.5.1 Cancelamento de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Cancelamento-de-Tickets)
 
-[2.5.1 Conclusão de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets)
+[2.5.2 Conclusão de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets)
 
 Vide imagem da tela de edição de Status.:
 
