@@ -20,6 +20,8 @@
 
 3. [Requisitos Não Funcionais][reqnotfunc]
 
+4. [Outros Recursos][others]
+
 [home]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Home
 [members]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Membros
 [abbr]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Defini%C3%A7oes-Acr%C3%B4nimos-&-Abrevia%C3%A7%C3%B5es
@@ -32,3 +34,4 @@
 [cancellticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Cancelamento-de-Tickets
 [closeticket]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets
 [reqnotfunc]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Requisitos-N%C3%A3o-Funcionais
+[others]: https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Outros-Recursos

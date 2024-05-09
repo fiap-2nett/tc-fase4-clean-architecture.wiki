@@ -20,6 +20,8 @@ Abaixo mais detalhes da solução.:
 
 [3. Requisitos Não Funcionais](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Requisitos-N%C3%A3o-Funcionais)
 
+[4. Outros Recursos](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Outros-Recursos)
+
 Vide tela de Login inicial da solução.:
 
 ![Login](./images/screens/login.png)
