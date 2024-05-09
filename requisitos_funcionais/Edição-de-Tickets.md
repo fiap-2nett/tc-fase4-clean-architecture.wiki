@@ -12,4 +12,4 @@ código HTTP 403 - Forbidden.
 
 Vide tela de edição de tickets abaixo.:
 
-![Edit](../images/screens/edit.png)
+![Edit](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/edit.png)

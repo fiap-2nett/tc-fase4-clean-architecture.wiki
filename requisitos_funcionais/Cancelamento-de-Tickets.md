@@ -21,6 +21,6 @@ indicando a obrigatoriedade do campo.
 
 Abaixo temos a tela de cancelamento de tickets.:
 
-![Cancel](../images/screens/cancel.png)
+![Cancel](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/cancel.png)
 
 

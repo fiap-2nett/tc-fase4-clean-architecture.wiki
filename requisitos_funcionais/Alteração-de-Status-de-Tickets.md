@@ -14,4 +14,4 @@
 
 Vide imagem da tela de edição de Status.:
 
-![ChangeStatus](../images/screens/changeStatus.png)
+![ChangeStatus](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/changeStatus.png)

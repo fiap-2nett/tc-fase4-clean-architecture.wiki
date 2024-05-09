@@ -17,8 +17,8 @@ deverá retornar o código HTTP 404 - Not Found, juntamente com uma mensagem de 
 
 Vide tela de atribuição de Tickets para outro analista, seguido da tela de auto atribuição de Tickets.:
 
-![AssignTo](../images/screens/assignTo.png)
-![AssignToMe](../images/screens/assignToMe.png)
+![AssignTo](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/assignTo.png)
+![AssignToMe](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/assignToMe.png)
 
 
 
