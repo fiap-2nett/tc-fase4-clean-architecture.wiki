@@ -1,29 +1,34 @@
-## Requisitos Não Funcionais
+## Requisitos Nï¿½o Funcionais
 
 ### 3.1 Usabilidade
 
-**[RNF01]** A API deve ser documentada e a ferramenta utilizada será o Swagger. 
+**[RNF01]** A API deve ser documentada e a ferramenta utilizada serï¿½ o Swagger. 
 
-**[RNF02]** O sistema deve possuir mensagens de erro claras e explícitas, visando facilitar a aprendizagem e,
+**[RNF02]** O sistema deve possuir mensagens de erro claras e explï¿½citas, visando facilitar a aprendizagem e,
 consequentemente, a usabilidade do sistema.
 
-### 3.2 Segurança
+### 3.2 Seguranï¿½a
 
-**[RNF03]** Determinadas funções precisam de autenticação prévia do usuário. Os usuários devem se autenticar com 
+**[RNF03]** Determinadas funï¿½ï¿½es precisam de autenticaï¿½ï¿½o prï¿½via do usuï¿½rio. Os usuï¿½rios devem se autenticar com 
 login e senha previamente cadastrados.
 
-**[RNF04]** A autenticação será feita por token.
+**[RNF04]** A autenticaï¿½ï¿½o serï¿½ feita por token.
 
-**[RNF05]** O sistema deverá permitir que o mesmo seja auditável com o emprego de logs.
+**[RNF05]** O sistema deverï¿½ permitir que o mesmo seja auditï¿½vel com o emprego de logs.
 
 ### 3.3 Desempenho
 
-**[RNF06]** O sistema deve ser rápido, permitindo que o usuário realize as funções desejadas.
+**[RNF06]** O sistema deve ser rï¿½pido, permitindo que o usuï¿½rio realize as funï¿½ï¿½es desejadas.
 
 ### 3.4  Requisitos de Processo
 
-**[RNF07]** O sistema deve ser desenvolvido em .NET na versão 7 com a  linguagem C#.
+**[RNF07]** O sistema deve ser desenvolvido em .NET na versï¿½o 7 com a  linguagem C#.
 
-**[RNF08]** O sistema deve ser desenvolvido observando padrão de projeto DDD, em todas as camadas e suas responsabilidades.
+**[RNF08]** O sistema deve ser desenvolvido observando padrï¿½o de projeto DDD, em todas as camadas e suas responsabilidades.
 
-**[RNF09]** O sistema deve ter conexão com um banco de dados SQL Server.
+**[RNF09]** O sistema deve ter conexï¿½o com um banco de dados SQL Server.
+
+
+Abaixo temos uma visualizaÃ§Ã£o do Swagger.:
+
+![Swagger](images/screens/swagger.png)

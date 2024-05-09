@@ -1,18 +1,21 @@
 ## Requisitos para Abertura de Tickets
 
-**[RF01]** O sistema dever· permitir a abertura de um 
-ticket por um usu·rio devidamente autorizado e autenticado.
+**[RF01]** O sistema dever√≠a permitir a abertura de um 
+ticket por um usu√°rio devidamente autorizado e autenticado.
 
-**[RF02]** O cÛdigo do ticket ser· gerado automaticamente pelo sistema.
+**[RF02]** O c√≥digo do ticket ser√° gerado automaticamente pelo sistema.
 
 **[RF03]** O sistema deve permitir a abertura do ticket apenas se os 
-dados a seguir estiverem devidamente preenchidos: Categoria e DescriÁ„o.
+dados a seguir estiverem devidamente preenchidos: Categoria e Descri√ß√£o.
 
-**[RF04]** Caso os itens informados no RF3 n„o estejam preenchidos 
-corretamente, a requisiÁ„o dever· retornar como resposta o 
-cÛdigo HTTP 400 - Bad Request, juntamente com uma mensagem de 
+**[RF04]** Caso os itens informados no RF3 n√£o estejam preenchidos 
+corretamente, a requisi√ß√£o dever√° retornar como resposta o 
+c√≥digo HTTP 400 - Bad Request, juntamente com uma mensagem de 
 erro indicando a obrigatoriedade dos campos.
 
-**[RF05]** Em caso de sucesso na submiss„o do ticket, o sistema 
-dever· retornar o cÛdigo do mesmo.
+**[RF05]** Em caso de sucesso na submiss√£o do ticket, o sistema 
+dever√° retornar o c√≥digo do mesmo.
 
+Abaixo podemos averiguar a tela de Tickets.:
+
+![Tickets](images/screens/tickets.png)
