@@ -1,0 +1,18 @@
+## Requisitos para Alteração de Status dos Tickets
+
+**[RF18]** Usuários com perfil “Analista” podem alterar o status de tickets que foram atribuídos a eles,
+desde que o status atual seja diferente de “Cancelado” ou “Concluído”. Para tanto, 
+deve ser fornecido o código do ticket e o código de status desejado.
+
+**[RF19]** Caso os usuários descritos RF18 solicitem a alteração de status de um ticket que já 
+está com o status “Cancelado” ou “Concluído”, o sistema deverá retornar como resposta o código
+HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+
+**[RF20]** A nenhum usuário é permitida a alteração do status de um ticket para “Novo”. 
+
+**[RF21]** Caso algum usuário tente realizar a ação descrita em RF20, o sistema deverá retornar como resposta 
+o código HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+
+[2.5.1 Cancelamento de Tickets](https://github.com/fiap-2nett/tc-fase1/wiki/Cancelamento-de-Tickets)
+
+[2.5.1 Conclusão de Tickets](https://github.com/fiap-2nett/tc-fase1/wiki/Conclus%C3%A3o-de-Tickets)
