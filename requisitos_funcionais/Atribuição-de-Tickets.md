@@ -1,24 +1,24 @@
-## Requisitos para AtribuiÁ„o de Tickets
+## Requisitos para Atribui√ß√£o de Tickets
 
-**[RF12]** Usu·rios com perfil ìAdministradorî podem atribuir tickets a um outro usu·rio - desde que este possua o perfil
-ìAnalistaî e o status do ticket seja ìNovoî, ìAtribuÌdoî, ìEm Andamentoî e/ou ìEm Esperaî. 
-Para tanto, deve ser fornecido o cÛdigo do ticket e o ID do usu·rio.
+**[RF12]** Usu√°rios com perfil "Administrador" podem atribuir tickets a um outro usu√°rio - desde que este possua o perfil "Analista" e o status do ticket seja "Novo", "Atribu√≠do", "Em Andamento" e/ou "Em Espera". 
 
-**[RF13]** Usu·rios com role ìAnalistaî podem atribuir tickets a si mesmos, desde que este 
-possua os seguintes status: ìNovoî. Para tanto, deve ser fornecido o cÛdigo do ticket.
+**[RF13]** Usu√°rios com role "Analista" podem atribuir tickets a si mesmos, desde que este 
+possua os seguintes status: "Novo".
 
-**[RF14]** Caso o cÛdigo do ticket n„o seja v·lido conforme descrito em RF12 e RF13, o sistema dever· 
-retornar o cÛdigo HTTP 404 - Not Found, juntamente com uma mensagem de erro.
+**[RF14]** Caso o ticket n√£o seja v√°lido conforme descrito em RF12 e RF13, o sistema dever√° 
+retornar o c√≥digo HTTP 404 - Not Found, juntamente com uma mensagem de erro.
 
-**[RF15]** No descrito em RF12, caso o ID do usu·rio informado n„o seja v·lido, o sistema 
-dever· retornar o cÛdigo HTTP 404 - Not Found, juntamente com uma mensagem de erro.
+**[RF15]** No descrito em RF12, caso o usu√°rio informado n√£o seja v√°lido, o sistema 
+dever√° retornar o c√≥digo HTTP 404 - Not Found, juntamente com uma mensagem de erro.
 
-**[RF16]** Caso o usu·rio que solicitou a atribuiÁ„o do ticket n„o se enquadre no descrito em RF12 e RF13, 
-o sistema dever· retornar como resposta o cÛdigo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+**[RF16]** Caso o usu√°rio que solicitou a atribui√ß√£o do ticket n√£o se enquadre no descrito em RF12 e RF13, o sistema dever√° retornar como resposta o c√≥digo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
 
-**[RF17]** Caso os usu·rios descritos em RF13 solicitem a atribuiÁ„o de um ticket que possua status diferente 
-dos permitidos, o sistema dever· retornar como resposta o cÛdigo HTTP 403 - Forbidden, 
-juntamente com uma mensagem de erro.
+**[RF17]** Caso os usu√°rios descritos em RF13 solicitem a atribui√ß√£o de um ticket que possua status diferente dos permitidos, o sistema dever√° retornar como resposta o c√≥digo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+
+Vide tela de atribui√ß√£o de Tickets para outro analista, seguido da tela de auto atribui√ß√£o de Tickets.:
+
+![AssignTo](../images/screens/assignTo.png)
+![AssignToMe](../images/screens/assignToMe.png)
 
 
 

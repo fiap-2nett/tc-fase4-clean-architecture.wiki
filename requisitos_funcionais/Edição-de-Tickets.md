@@ -1,11 +1,15 @@
-## Requisitos para Edição de Tickets
+## Requisitos para EdiÃ§Ã£o de Tickets
 
-**[RF09]** Por meio do código do ticket, o sistema deverá permitir que o usuário 
-que o submeteu possa alterar os seguintes campos: Descrição e Categoria.
+**[RF09]** Por meio do cÃ³digo do ticket, o sistema deverÃ¡ permitir que o usuÃ¡rio 
+que o submeteu possa alterar os seguintes campos: DescriÃ§Ã£o e Categoria.
 
-**[RF10]** Caso o código do ticket não seja válido, o sistema deverá retornar 
-o código HTTP 404 - Not Found, juntamente com uma mensagem de erro.
+**[RF10]** Caso o cÃ³digo do ticket nÃ£o seja vÃ¡lido, o sistema deverÃ¡ retornar 
+o cÃ³digo HTTP 404 - Not Found, juntamente com uma mensagem de erro.
 
-**[RF11]** Para a alteração dos campos “Descrição” e “Categoria”, se o solicitante 
-da alteração não for o usuário que criou o ticket, o sistema deverá retornar o 
-código HTTP 403 - Forbidden.
+**[RF11]** Para a alteraÃ§Ã£o dos campos "DescriÃ§Ã£o" e "Categoria", se o solicitante 
+da alteraÃ§Ã£o nÃ£o for o usuÃ¡rio que criou o ticket, o sistema deverÃ¡ retornar o 
+cÃ³digo HTTP 403 - Forbidden.
+
+Vide tela de ediÃ§Ã£o de tickets abaixo.:
+
+![Edit](../images/screens/edit.png)

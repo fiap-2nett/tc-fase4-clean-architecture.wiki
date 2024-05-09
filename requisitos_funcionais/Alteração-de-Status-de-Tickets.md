@@ -1,18 +1,17 @@
-## Requisitos para Alteração de Status dos Tickets
+## Requisitos para AlteraÃ§Ã£o de Status dos Tickets
 
-**[RF18]** Usuários com perfil “Analista” podem alterar o status de tickets que foram atribuídos a eles,
-desde que o status atual seja diferente de “Cancelado” ou “Concluído”. Para tanto, 
-deve ser fornecido o código do ticket e o código de status desejado.
+**[RF18]** UsuÃ¡rios com perfil "Analista" podem alterar o status de tickets que foram atribuÃ­dos a eles, desde que o status atual seja diferente de "Cancelado" ou "ConcluÃ­do". 
 
-**[RF19]** Caso os usuários descritos RF18 solicitem a alteração de status de um ticket que já 
-está com o status “Cancelado” ou “Concluído”, o sistema deverá retornar como resposta o código
-HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+**[RF19]** Caso os usuÃ¡rios descritos RF18 solicitem a alteraÃ§Ã£o de status de um ticket que jÃ¡ estÃ¡ com o status "Cancelado" ou "ConcluÃ­do", o sistema deverÃ¡ retornar como resposta o cÃ³digo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
 
-**[RF20]** A nenhum usuário é permitida a alteração do status de um ticket para “Novo”. 
+**[RF20]** A nenhum usuÃ¡rio Ã© permitida a alteraÃ§Ã£o do status de um ticket para "Novo". 
 
-**[RF21]** Caso algum usuário tente realizar a ação descrita em RF20, o sistema deverá retornar como resposta 
-o código HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+**[RF21]** Caso algum usuÃ¡rio tente realizar a aÃ§Ã£o descrita em RF20, o sistema deverÃ¡ retornar como resposta o cÃ³digo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
 
 [2.5.1 Cancelamento de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Cancelamento-de-Tickets)
 
-[2.5.1 Conclusão de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets)
+[2.5.1 ConclusÃ£o de Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/Conclus%C3%A3o-de-Tickets)
+
+Vide imagem da tela de ediÃ§Ã£o de Status.:
+
+![ChangeStatus](../images/screens/changeStatus.png)

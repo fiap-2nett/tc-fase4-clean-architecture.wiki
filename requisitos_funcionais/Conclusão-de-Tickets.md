@@ -1,24 +1,26 @@
-## Requisitos para Conclus„o dos Tickets
+## Requisitos para Conclus√£o dos Tickets
 
-**[RF27]** O sistema n„o dever· permitir a conclus„o de tickets que estejam 
-com status ìNovoî. Antes de serem concluÌdos, estes precisam ser atribuÌdos 
-a um analista respons·vel.
+**[RF27]** O sistema n√£o dever√° permitir a conclus√£o de tickets que estejam 
+com status "Novo". Antes de serem conclu√≠dos, estes precisam ser atribu√≠dos 
+a um analista respons√°vel.
 
-**[RF28]** O sistema dever· permitir a conclus„o de tickets pelos usu·rios com 
-perfil de ìAnalistaî, desde que este seja o respons·vel pelo ticket em quest„o.
+**[RF28]** O sistema dever√° permitir a conclus√£o de tickets pelos usu√°rios com 
+perfil de "Analista", desde que este seja o respons√°vel pelo ticket em quest√£o.
 
-**[RF29]** Caso o usu·rio que solicitou a conclus„o do ticket n„o se enquadre no descrito em RF28,
-o sistema dever· retornar como resposta o cÛdigo HTTP 403 - Forbidden, 
+**[RF29]** Caso o usu√°rio que solicitou a conclus√£o do ticket n√£o se enquadre no descrito em RF28, o sistema dever√° retornar como resposta o c√≥digo HTTP 403 - Forbidden, 
 juntamente com uma mensagem de erro.
 
-**[RF31]** Caso o usu·rio - seja de perfil ìAnalistaî ou ìAdministradorî - tente concluir 
-um ticket que se enquadre no descrito em RF27, o sistema dever· retornar como resposta 
-o cÛdigo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
+**[RF31]** Caso o usu√°rio - seja de perfil "Analista" ou "Administrador" - tente concluir 
+um ticket que se enquadre no descrito em RF27, o sistema dever√° retornar como resposta 
+o c√≥digo HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
 
-**[RF32]** Tickets com status ìCanceladoî n„o podem ter seu status alterado para ìConcluÌdoî.
+**[RF32]** Tickets com status "Cancelado" n√£o podem ter seu status alterado para "Conclu√≠do".
 
-**[RF33]** Caso o usu·rio tente concluir um ticket que se enquadre no descrito em RF32, 
-o sistema dever· retornar como resposta o cÛdigo HTTP 403 - Forbidden, 
+**[RF33]** Caso o usu√°rio tente concluir um ticket que se enquadre no descrito em RF32, 
+o sistema dever√° retornar como resposta o c√≥digo HTTP 403 - Forbidden, 
 juntamente com uma mensagem de erro.
 
+Abaixo tela de conclus√£o de tickets.:
+
+![Complete](../images/screens/complete.png)
 

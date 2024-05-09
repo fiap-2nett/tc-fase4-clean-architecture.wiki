@@ -16,6 +16,5 @@ erro indicando a obrigatoriedade dos campos.
 **[RF05]** Em caso de sucesso na submissão do ticket, o sistema 
 deverá retornar o código do mesmo.
 
-Abaixo podemos averiguar a tela de Tickets.:
-
-![Tickets](images/screens/tickets.png)
+Temos abaixo a tela para abertura de Tickets.:
+![AberturaTickets](../images/screens/openTickets.png)

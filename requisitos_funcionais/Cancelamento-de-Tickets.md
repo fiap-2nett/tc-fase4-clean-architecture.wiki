@@ -1,27 +1,26 @@
 ## Requisitos para Cancelamento dos Tickets
 
-**[RF22]** O sistema dever· permitir o cancelamento de tickets pelos seguintes usu·rios: 
+**[RF22]** O sistema dever√° permitir o cancelamento de tickets pelos seguintes usu√°rios: 
 1. Quem o submeteu; 
-2. Usu·rios com perfil ìAdministradorî e 
-3. O usu·rio com ìAnalistaî ao qual o ticket foi atribuÌdo. 
+2. Usu√°rios com perfil "Administrador" e 
+3. O "Analista" ao qual o ticket foi atribu√≠do. 
 
-**[RF23]** Para cancelamento do ticket, deve ser obrigatoriamente informado: 
-o cÛdigo do ticket e o motivo do cancelamento.
+**[RF23]** Para cancelamento do ticket, deve ser obrigatoriamente informado o motivo do cancelamento e o c√≥digo do ticket.
 
-**[RF24]** Caso o usu·rio que solicitou o cancelamento do ticket n„o se enquadre no descrito 
-em RF22, o sistema dever· retornar como resposta o cÛdigo HTTP 403 - Forbidden, 
+**[RF24]** Caso o usu√°rio que solicitou o cancelamento do ticket n√£o se enquadre no descrito 
+em RF22, o sistema dever√° retornar como resposta o c√≥digo HTTP 403 - Forbidden, 
 juntamente com uma mensagem de erro.
 
-**[RF25]** Caso o cÛdigo do ticket informado em RF23 n„o seja v·lido, o sistema dever· retornar 
-o cÛdigo HTTP 404 - Not Found juntamente com uma mensagem de erro.
+**[RF25]** Caso o c√≥digo do ticket informado em RF23 n√£o seja v√°lido, o sistema dever√° retornar o c√≥digo HTTP 404 - Not Found juntamente com uma mensagem de erro.
 
-**[RF26]** Caso o motivo do cancelamento n„o seja informado, a requisiÁ„o dever· retornar 
-como resposta o cÛdigo HTTP 400 - Bad Request, juntamente com uma mensagem de erro 
+**[RF26]** Caso o motivo do cancelamento n√£o seja informado, a requisi√ß√£o dever√° retornar 
+como resposta o c√≥digo HTTP 400 - Bad Request, juntamente com uma mensagem de erro 
 indicando a obrigatoriedade do campo.
 
-**[RF30]** Usu·rios com perfil ìAdministradorî podem cancelar tickets que n„o est„o atribuÌdos a si, desde que respeitado 
-o exposto em RF27.
+**[RF30]** Usu√°rios com perfil "Administrador" podem cancelar tickets que n√£o est√£o atribu√≠dos a si, desde que respeitado o exposto em RF27.
 
+Abaixo temos a tela de cancelamento de tickets.:
 
+![Cancel](../images/screens/cancel.png)
 
 

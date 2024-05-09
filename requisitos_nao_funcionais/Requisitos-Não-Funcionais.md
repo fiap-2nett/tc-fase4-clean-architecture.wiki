@@ -31,4 +31,4 @@ login e senha previamente cadastrados.
 
 Abaixo temos uma visualização do Swagger.:
 
-![Swagger](images/screens/swagger.png)
+![Swagger](../images/screens/swagger.png)

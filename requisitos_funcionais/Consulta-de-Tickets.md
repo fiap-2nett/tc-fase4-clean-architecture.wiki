@@ -1,13 +1,14 @@
 ## Requisitos para Consulta de Tickets
 
-**[RF06]** O sistema deve permitir a opÁ„o de consulta de ticket por meio de seu cÛdigo.
+**[RF06]** O sistema deve permitir a op√ß√£o de consulta de ticket por meio de seu c√≥digo.
 
-**[RF07]** Caso o cÛdigo do ticket informado em RF06 n„o seja v·lido, 
-o sistema dever· retornar o cÛdigo HTTP 404 - Not Found juntamente com uma mensagem de erro.
+**[RF07]** Caso o c√≥digo do ticket informado em RF06 n√£o seja v√°lido, 
+o sistema dever√° retornar o c√≥digo HTTP 404 - Not Found juntamente com uma mensagem de erro.
 
-**[[RF08]** O sistema deve permitir que um usu·rio logado consiga ver todos os tickets que j· 
-submeteu e, em caso de usu·rios do com perfil ìAnalistaî, tambÈm poder· visualizar aqueles 
-atribuÌdos a ele.
+**[RF08]** O sistema deve permitir que um usu√°rio logado consiga ver todos os tickets que j√°
+submeteu e, em caso de usu√°rios do com perfil "Analista", tamb√©m poder√° visualizar aqueles 
+atribu√≠dos a ele.
 
-
+Abaixo vemos a lista de tickets.:
+![Tickets](../images/screens/tickets.png)
 
