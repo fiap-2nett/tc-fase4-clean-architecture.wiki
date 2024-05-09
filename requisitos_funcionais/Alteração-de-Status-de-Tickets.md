@@ -1,5 +1,3 @@
-## Requisitos para Alteração de Status dos Tickets
-
 **[RF18]** Usuários com perfil "Analista" podem alterar o status de tickets que foram atribuídos a eles, desde que o status atual seja diferente de "Cancelado" ou "Concluído". 
 
 **[RF19]** Caso os usuários descritos RF18 solicitem a alteração de status de um ticket que já está com o status "Cancelado" ou "Concluído", o sistema deverá retornar como resposta o código HTTP 403 - Forbidden, juntamente com uma mensagem de erro.
