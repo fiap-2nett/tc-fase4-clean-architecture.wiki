@@ -10,5 +10,5 @@ submeteu e, em caso de usuários do com perfil "Analista", também poderá visua
 atribuídos a ele.
 
 Abaixo vemos a lista de tickets.:
-![Tickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/tickets.png)
+![Tickets](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/tickets.png)
 

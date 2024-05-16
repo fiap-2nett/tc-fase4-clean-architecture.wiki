@@ -17,4 +17,4 @@ erro indicando a obrigatoriedade dos campos.
 deverá retornar o código do mesmo.
 
 Temos abaixo a tela para abertura de Tickets.:
-![AberturaTickets](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/openTickets.png)
+![AberturaTickets](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/openTickets.png)

@@ -31,4 +31,4 @@ login e senha previamente cadastrados.
 
 Abaixo temos uma visualização do Swagger.:
 
-![Swagger](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/swagger.png)
+![Swagger](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/swagger.png)

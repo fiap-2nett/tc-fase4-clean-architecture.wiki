@@ -22,5 +22,5 @@ juntamente com uma mensagem de erro.
 
 Abaixo tela de conclusão de tickets.:
 
-![Complete](https://github.com/fiap-2nett/tc04-Wiki-temp/wiki/images/screens/complete.png)
+![Complete](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/complete.png)
 
