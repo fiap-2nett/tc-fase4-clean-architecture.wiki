@@ -47,7 +47,7 @@ Para os mais curiosos o Portal oferece ainda a possibilidade de averiguar as log
 
 ### Documentação da API
 
-Por fim é possível averiguar a documentação da API que executa no Backend do Portal, além de efetuar testes de envio de requisições por meio do Swagger.:
+Por fim é possível averiguar a documentação da API que constitui o Backend do Portal, além de efetuar testes de envio de requisições por meio do Swagger.:
 
 ![SwaggerMenu](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/swagger_menu.png)
 ![Swagger](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/swagger.png)
