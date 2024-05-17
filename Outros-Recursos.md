@@ -30,11 +30,25 @@ ações.:
 
 ### Autogestão de Perfil
 
-Por fim os usuários podem realizar a gestão de seus próprios perfis com opções como
+Os usuários podem realizar a gestão de seus próprios perfis com opções como
 trocar o nome/sobrenome cadastrado, e/ou trocar a senha e até desativarem suas contas.:
 
-![Success](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/profile.png)
+![Options](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/profile_options.png)
+![Profile](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/profile.png)
+![Password](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/password.png)
 
+### Logs da Aplicação
 
+Para os mais curiosos o Portal oferece ainda a possibilidade de averiguar as logs de execução da aplicação.:
 
+![Serilog](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/serilog_menu.png)
+![Requests](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/serilog_requests.png)
+![Dash](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/serilog_dash.png)
+
+### Documentação da API
+
+Por fim é possível averiguar a documentação da API que executa no Backend do Portal, além de efetuar testes de envio de requisições por meio do Swagger.:
+
+![SwaggerMenu](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/swagger_menu.png)
+![Swagger](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/swagger.png)
 
