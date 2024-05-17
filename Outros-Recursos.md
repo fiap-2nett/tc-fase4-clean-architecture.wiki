@@ -31,7 +31,7 @@ ações.:
 ### Autogestão de Perfil
 
 Os usuários podem realizar a gestão de seus próprios perfis com opções como
-trocar o nome/sobrenome cadastrado, e/ou trocar a senha e até desativarem suas contas.:
+trocar o nome/sobrenome cadastrado, e/ou trocar a senha.:
 
 ![Options](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/profile_options.png)
 ![Profile](https://github.com/fiap-2nett/tc-fase4-clean-architecture/wiki/images/screens/profile.png)
